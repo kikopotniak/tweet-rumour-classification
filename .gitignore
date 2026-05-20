@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (слишком большой для GitHub — скачайте по инструкции в data/README.md)
+data/pheme-rnr-dataset/
+pheme-rnr-dataset/
+data/*.csv
+data/*.json
+data/*.zip
+
+# Черновые / устаревшие ноутбуки (основной ноутбук — в notebooks/)
+znoev_fake_news.ipynb
+znoev_fake_news_detector.ipynb
+fake_news_test.ipynb
+
+# Материалы курса (не для публикации)
+[MLinside]*.pdf
+fake_news_detection.pdf
+
+# Models
+models/
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
