@@ -81,7 +81,7 @@
 
 ```bash
 # 1. Клонировать репозиторий
-git clone https://github.com/YOUR_USERNAME/tweet-rumour-classification.git
+git clone https://github.com/kikopotniak/tweet-rumour-classification.git
 cd tweet-rumour-classification
 
 # 2. Создать и активировать виртуальное окружение
@@ -97,8 +97,8 @@ python -m spacy download en_core_web_sm
 
 # 5. Скачать датасет (см. data/README.md) и распаковать в data/pheme-rnr-dataset/
 
-# 6. Открыть ноутбук
-jupyter notebook notebooks/01_full_pipeline.ipynb
+# 6. Запускать ноутбуки по порядку
+jupyter notebook
 ```
 
 ---
@@ -107,15 +107,21 @@ jupyter notebook notebooks/01_full_pipeline.ipynb
 
 ```
 tweet-rumour-classification/
-├── README.md                        # описание проекта
-├── requirements.txt                 # зависимости
+├── README.md
+├── requirements.txt
 ├── .gitignore
 ├── LICENSE
 ├── data/
-│   └── README.md                    # инструкция по скачиванию датасета
+│   ├── README.md                        # инструкция по скачиванию датасета
+│   └── processed/                       # генерируется автоматически при запуске
+│       ├── sources_df.csv               # результат 01_eda
+│       ├── train_df.csv                 # результат 02_preprocessing
+│       └── test_df.csv
 ├── notebooks/
-│   └── 01_full_pipeline.ipynb       # полный пайплайн: EDA → модели → сравнение
-└── images/                          # графики для README (confusion matrix и др.)
+│   ├── 01_eda.ipynb                     # загрузка данных, EDA
+│   ├── 02_preprocessing.ipynb           # очистка текста, лемматизация, split
+│   └── 03_models.ipynb                  # векторизация, 4 модели, сравнение
+└── images/                              # графики для README
 ```
 
 ---

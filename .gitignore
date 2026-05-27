@@ -22,6 +22,7 @@ ENV/
 # Data (слишком большой для GitHub — скачайте по инструкции в data/README.md)
 data/pheme-rnr-dataset/
 pheme-rnr-dataset/
+data/processed/
 data/*.csv
 data/*.json
 data/*.zip
@@ -30,6 +31,7 @@ data/*.zip
 znoev_fake_news.ipynb
 znoev_fake_news_detector.ipynb
 fake_news_test.ipynb
+notebooks/01_full_pipeline.ipynb
 
 # Материалы курса (не для публикации)
 [MLinside]*.pdf
