@@ -140,4 +140,4 @@ tweet-rumour-classification/
 
 ## Автор
 
-**Александр Зноев** — [GitHub](https://github.com/YOUR_USERNAME)
+**Александр Зноев** — [GitHub](https://github.com/kikopotniak)
