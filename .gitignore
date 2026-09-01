@@ -31,10 +31,17 @@ data/*.zip
 znoev_fake_news.ipynb
 znoev_fake_news_detector.ipynb
 fake_news_test.ipynb
+znoev_fake_news_experiments.ipynb
 notebooks/01_full_pipeline.ipynb
 
+# Служебное
+.backup_before_fix/
+catboost_info/
+publish_to_github.sh
+
 # Материалы курса (не для публикации)
-[MLinside]*.pdf
+# скобки экранированы: в glob [ ... ] — это класс символов, а не литерал
+\[MLinside\]*.pdf
 fake_news_detection.pdf
 
 # Models
